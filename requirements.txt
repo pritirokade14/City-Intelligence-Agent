@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+python-dotenv
+pydantic
+ipykernel
+jupyter
+streamlit
+requests
+tavily-python
+rich
+ 
